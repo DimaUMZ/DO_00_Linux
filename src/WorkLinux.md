@@ -49,7 +49,7 @@
       + id newuser
       + cat /etc/passwd | grep newuser
 
-  ![Создание пользователя](image-3.png)
+  ![Создание пользователя](/images/image-3.png)
 
 ## Part 3. Настройка сети ОС ##
   1. Изменение hostname:
@@ -61,7 +61,7 @@
     - ip -c link show
     - Интерфейс loopback - фундаментальная часть сетевой подсистемы Linux, обеспечивающая критически важную функциональность для работы как системных сервисов, так и пользовательских приложений.
     - DHCP (Dynamic Host Configuration Protocol) – это сетевой протокол, который автоматически назначает IP-адреса и другие сетевые параметры (маску подсети, шлюз по умолчанию, DNS-серверы) устройствам в локальной сети.
-    ![Сетевые интерфейсы](image-4.png)
+    ![Сетевые интерфейсы](/images/image-4.png)
   3. Настройка статического IP:
     - sudo nano /etc/netplan/00-installer-config.yaml
     - Конфигурация:
@@ -80,7 +80,7 @@
     - sudo netplan apply
   5. Проверка сети:
     - ping -c 4 ya.ru
-  ![Проверка сети](image-5.png)
+  ![Проверка сети](/images/image-5.png)
 
 ## Part 4. Обновление ОС ##
   1. Обновление пакетов:
@@ -90,7 +90,7 @@
   2. Проверка обновлений:
     - sudo apt update
     - sudo apt upgrade
-  ![Отсутствие обновлений](image-7.png)
+  ![Отсутствие обновлений](/images/image-7.png)
 
 ## Part 5. Настройка sudo ##
   1. Добавление пользователя в sudoers:
@@ -101,7 +101,7 @@
   3. Изменение hostname:
     - sudo hostnamectl set-hostname newuser-pc
     - hostnamectl
-  ![Изменение hostname](image-8.png)
+  ![Изменение hostname](/images/image-8.png)
 
 ## Part 6. Настройка времени ##
   1. Активация NTP:
@@ -109,7 +109,7 @@
   2. Проверка статуса:
     - timedatectl status
     - timedatectl show | grep NTPSynchronized
-  ![Статус NTP](image-9.png)
+  ![Статус NTP](/images/image-9.png)
 
 ## Part 7. Текстовые редакторы ##
   1. Установка редакторов:
@@ -123,11 +123,11 @@
         * :q! - выход без сохранения
         * /text - поиск текста
         * :%s/old/new/g - замена текста  
-  ![Пример Vim](image-10.png)
-  ![Пример Vim](image-11.png)
-  ![Пример Vim](image-12.png)
-  ![Поиск текста](image-13.png)
-  ![Замена текста](image-14.png)
+  ![Пример Vim](/images/image-10.png)
+  ![Пример Vim](/images/image-11.png)
+  ![Пример Vim](/images/image-12.png)
+  ![Поиск текста](/images/image-13.png)
+  ![Замена текста](/images/image-14.png)
 
   3. Создание/открытие файла:
     - nano имя_файла.txt
@@ -165,12 +165,12 @@
         * Y - заменить текущее вхождение
         * N - пропустить
         * A - заменить все вхождения
-  ![создаем файл](image-15.png)
-  ![меняем без сохранения](image-16.png)
-  ![меняем без сохранения подтверждение](image-17.png)
-  ![поиск по документу](image-18.png)
-  ![Замена слов в документе](image-19.png)
-  ![Замена слов в документе подтверждение](image-20.png)
+  ![создаем файл](/images/image-15.png)
+  ![меняем без сохранения](/images/image-16.png)
+  ![меняем без сохранения подтверждение](/images/image-17.png)
+  ![поиск по документу](/images/image-18.png)
+  ![Замена слов в документе](/images/image-19.png)
+  ![Замена слов в документе подтверждение](/images/image-20.png)
 
   4. Основные команды Joe
     - Создание/открытие файла:
@@ -218,13 +218,13 @@
       + sudo nano /etc/ssh/sshd_config
       + Изменил:
         * Port 2022
-    ![установил ssh, перед перезагрузкой системы](image-25.png)
+    ![установил ssh, перед перезагрузкой системы](/images/image-25.png)
   2. Перезапуск службы:
     - sudo systemctl restart ssh
     - sudo systemctl enable ssh
     - Проверка:
       + sudo netstat -tulnp | grep ssh
-    ![Проверка SSH](image-26.png)
+    ![Проверка SSH](/images/image-26.png)
 
 ## Part 9. Утилиты мониторинга ##
   1. Установка htop:
@@ -239,7 +239,7 @@
       + CPU: 0.0% us, 0.0% sy
       + Mem: 343.6/4878.5 MB
       + Swap: 0.0/4471.6 MB
-      ![Использование top](image-27.png)
+      ![Использование top](/images/image-27.png)
 
 
 ## Part 10. Использование утилиты fdisk ##
@@ -295,11 +295,11 @@
     - -h - человекочитаемый формат
     - --max-depth=N - ограничение глубины сканирования
     - du output
-    ![использование du](image-28.png)
-    ![Использование du](image-29.png)
-    ![Учетные записи](image-30.png)
-    ![var](image-31.png)
-    ![var/log](image-32.png)
+    ![использование du](/images/image-28.png)
+    ![Использование du](/images/image-29.png)
+    ![Учетные записи](/images/image-30.png)
+    ![var](/images/image-31.png)
+    ![var/log](/images/image-32.png)
 
 
 
@@ -318,9 +318,9 @@
   5. Экспорт результатов:
     - ncdu -o report.txt /var
     - ncdu interface
-    ![ncdu /home](image-33.png)
-    ![ncdu /var](image-34.png)
-    ![ncdu /var/log](image-35.png)
+    ![ncdu /home](/images/image-33.png)
+    ![ncdu /var](/images/image-34.png)
+    ![ncdu /var/log](/images/image-35.png)
 
 
 
@@ -338,21 +338,21 @@
     - journalctl -u sshd - логи службы
     - tail -f /var/log/syslog - мониторинг в реальном времени
     - auth log
-    ![Система](image-36.png)
-    ![Использование логов](image-37.png)
-    ![Использование tail 1](image-38.png)
+    ![Система](/images/image-36.png)
+    ![Использование логов](/images/image-37.png)
+    ![Использование tail 1](/images/image-38.png)
 
 ## Part 15. Использование планировщика CRON ##
   1. Редактирование заданий:
     - crontab -e
   2. Добавление задания:
     - */2 * * * * /usr/bin/uptime >> ~/uptime.log 2>&1
-    ![Установка задачи на автоповтор](image-39.png)
+    ![Установка задачи на автоповтор](/images/image-39.png)
   3. Просмотр заданий:
     - crontab -l
   4. Поиск в логах:
     - grep CRON /var/log/syslog | grep uptime
-    ![использование uptime и проверка выполнения](image-40.png)
+    ![использование uptime и проверка выполнения](/images/image-40.png)
   5. Удаление заданий:
     - crontab -r
   6. Проверка выполнения:
@@ -366,4 +366,4 @@
     ncdu	     Интерактивный анализ	(интерактивный)	                          ncdu /home
     cron	     Планировщик задач	-e редактирование, -l список	              crontab -e
     Все команды были протестированы на Ubuntu 20.04 LTS и сопровождаются реальными скриншотами выполнения. 
-    ![Проверка выполнения](image-41.png)
+    ![Проверка выполнения](/images/image-41.png)
