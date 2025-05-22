@@ -31,7 +31,7 @@
     - Вошел под созданным пользователем
     - Проверка версии:
       + cat /etc/issue  
-  ![Проверка версии Ubuntu](./images/image-2.png)
+  ![Проверка версии Ubuntu](/home/fossowlo/D01_Linux.ID_356272-1/images/image-2.png)
 
 ## Part 2. Создание пользователя ##
   1. Создание пользователя:
@@ -48,6 +48,7 @@
     - Проверка создания:
       + id newuser
       + cat /etc/passwd | grep newuser
+
   ![Создание пользователя](image-3.png)
 
 ## Part 3. Настройка сети ОС ##
